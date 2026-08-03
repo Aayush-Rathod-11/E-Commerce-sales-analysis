@@ -1,5 +1,6 @@
 # Business Insights Report
-**E-Commerce Sales Analysis — Project 01, PlutoAcademy Data Analytics Internship**
+
+**E-Commerce Sales Analysis**
 
 **Analysis window:** January 2017 – August 2018 (complete months only; see Step 1 cleaning notes)
 **Total revenue:** R$13,181,027 | **Total orders:** 96,211
@@ -8,9 +9,9 @@
 
 ## Insight 1 — No single category dominates; the top 5 are tightly clustered
 
-**Finding (Chart 1 — Revenue by Category):** `health_beauty` is the #1 category at R$1,229,558 (9.3% of total revenue), but it's barely ahead of `watches_gifts` (R$1,163,466, 8.8%) and `bed_bath_table` (R$1,022,956, 7.8%). The top 5 categories span a narrow 6.7%–9.3% band — none is a runaway "hero" product line.
+**Finding (Chart 1 — Revenue by Category):** 'health_beauty' is the #1 category at R$1,229,558 (9.3% of total revenue), but it's barely ahead of 'watches_gifts' (R$1,163,466, 8.8%) and 'bed_bath_table' (R$1,022,956, 7.8%). The top 5 categories span a narrow 6.7%–9.3% band — none is a runaway "hero" product line.
 
-**Recommendation:** Don't over-concentrate marketing spend on `health_beauty` alone. Since revenue is spread across several similarly-performing categories, run cross-category bundle promotions (e.g. pairing `bed_bath_table` with `furniture_decor`) to lift basket size, and protect the business from a single-category demand shock by keeping ad spend diversified across the top 5.
+**Recommendation:** Don't over-concentrate marketing spend on 'health_beauty' alone. Since revenue is spread across several similarly-performing categories, run cross-category bundle promotions (e.g. pairing 'bed_bath_table' with 'furniture_decor') to lift basket size, and protect the business from a single-category demand shock by keeping ad spend diversified across the top 5.
 
 ---
 
@@ -24,7 +25,7 @@
 
 ## Insight 3 — Revenue is heavily concentrated in one state (São Paulo)
 
-**Finding (Chart 3 — Regional Sales):** São Paulo (SP) alone generates R$5,055,587 — **38.4% of all revenue** — more than Rio de Janeiro (RJ, 13.3%) and Minas Gerais (MG, 11.7%) *combined*. The #2 and #3 states together still don't match SP alone.
+**Finding (Chart 3 — Regional Sales):** São Paulo (SP) alone generates R$5,055,587 — **38.4% of all revenue** — more than Rio de Janeiro (RJ, 13.3%) and Minas Gerais (MG, 11.7%) _combined_. The #2 and #3 states together still don't match SP alone.
 
 **Recommendation:** This concentration is a business risk, not just a strength — a regional logistics disruption, a strong local competitor, or a downturn in SP would hit total revenue disproportionately hard. Recommend a deliberate regional-growth investment (localized marketing, faster shipping partnerships) targeted at RJ and MG, the two states with the clearest existing demand to build on.
 
@@ -48,6 +49,6 @@
 
 ## Most Surprising Finding
 
-Looking at the category × month heatmap (**Chart 6**), the assumption going in was that `watches_gifts`' success was mostly a Black Friday story, since it's the #2 category and Chart 2 shows a big November 2017 spike. But `watches_gifts`' single best month was actually **May 2018** (R$119,365) — outperforming its own November 2017 result (R$95,292) by 25%, well outside the Black Friday period. That suggests this category's growth is structural and ongoing, not a one-off seasonal effect — worth a deeper, separate look at what drove that May 2018 performance (a promotion, a new product line, or a supplier change) so it can potentially be repeated.
+Looking at the category × month heatmap (**Chart 6**), the assumption going in was that 'watches_gifts'' success was mostly a Black Friday story, since it's the #2 category and Chart 2 shows a big November 2017 spike. But 'watches_gifts'' single best month was actually **May 2018** (R$119,365) — outperforming its own November 2017 result (R$95,292) by 25%, well outside the Black Friday period. That suggests this category's growth is structural and ongoing, not a one-off seasonal effect — worth a deeper, separate look at what drove that May 2018 performance (a promotion, a new product line, or a supplier change) so it can potentially be repeated.
 
 ---
