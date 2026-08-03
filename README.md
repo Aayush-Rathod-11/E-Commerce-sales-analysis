@@ -1,6 +1,6 @@
 # E-Commerce-Sales-Analysis
 
-**Project 01 — PlutoAcademy Data Analytics Internship (Week 2)**
+**Project**
 
 An end-to-end analysis of the Olist Brazilian E-Commerce dataset: data cleaning, 5 core business questions, 6 visualizations, a Power BI dashboard, and a business insights report with actionable recommendations.
 
